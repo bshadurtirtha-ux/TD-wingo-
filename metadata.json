@@ -1,0 +1,6 @@
+{
+  "name": "Wingo Royale — Lottery Wheel & Predictor",
+  "description": "An interactive Wingo 1-minute lottery wheel game and pattern predictor featuring an authentic 10-segment brass wheel, live synced countdown, virtual chip wagers, and deterministic trend analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
